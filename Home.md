@@ -12,3 +12,5 @@ Welcome to Team Vietnam!
 Fork repo này, điền tên, thông tin GitHub và LinkedIn account vào file [README.md](https://github.com/team-vietnam/members/blob/master/README.md), sau đấy tạo Pull Request. Khi tạo Pull Request bạn hãy ghi vào ticket những thông tin như
 1. Mức độ quen thuộc của bạn đối với Git và [GitHub](https://github.com), vài lệnh Git mà bạn học được từ [Learn Enough Git to Be Dangerous](https://www.learnenough.com/git-tutorial)
 2. Một số dòng lệnh Linux mà bạn tâm đắc nhất từ quyển [Learn Enough Command Line to Be Dangerous](https://www.learnenough.com/command-line-tutorial)
+
+Xem hướng dẫn minh hoạ: [video](https://youtu.be/5ue3qWR0mjA).
