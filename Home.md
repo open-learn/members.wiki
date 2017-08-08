@@ -13,8 +13,9 @@ Fork repo này, điền tên, thông tin GitHub và LinkedIn account vào file [
 1. Mức độ quen thuộc của bạn đối với Git và [GitHub](https://github.com), vài lệnh Git mà bạn học được từ [Learn Enough Git to Be Dangerous](https://www.learnenough.com/git-tutorial)
 2. Một số dòng lệnh Linux mà bạn tâm đắc nhất từ quyển [Learn Enough Command Line to Be Dangerous](https://www.learnenough.com/command-line-tutorial)
 
-#### Video
-Xem hướng dẫn minh hoạ: [video](https://youtu.be/5ue3qWR0mjA).
+#### [Video](https://youtu.be/5ue3qWR0mjA) hướng dẫn minh hoạ
+
+#### [New member checklist](https://github.com/team-vietnam/members/wiki/New-member-checklist)
 
 ### Cách merge về master
 
