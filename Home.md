@@ -24,8 +24,8 @@ và qua comment trong GitHub ticket.
 3. [GitHub](https://github.com) là một trong những dịch vụ phổ biến nhất để quản lý và chia sẻ source code trong dự án phần mềm. Để làm quen hãy sử dụng [GitHub pages](https://pages.github.com) để giới thiệu bản thân và các dự án open source mà bạn đã sử dụng hoặc có đóng góp. 
 4. Chuyên gia lập trình không thể không dùng command line một cách nhuần nhuyễn. Hãy bổ sung hoặc ôn lại kiến thức thông qua quyển [Learn Enough Command Line to Be Dangerous](https://www.learnenough.com/command-line-tutorial). 
 5. Fork repo này, điền tên, thông tin GitHub và LinkedIn account vào file [README.md](https://github.com/team-vietnam/members/blob/master/README.md), sau đấy tạo Pull Request. Khi tạo Pull Request bạn hãy ghi vào ticket những thông tin như
-1. Mức độ quen thuộc của bạn đối với Git và [GitHub](https://github.com), vài lệnh Git mà bạn học được từ [Learn Enough Git to Be Dangerous](https://www.learnenough.com/git-tutorial)
-2. Một số dòng lệnh Linux mà bạn tâm đắc nhất từ quyển [Learn Enough Command Line to Be Dangerous](https://www.learnenough.com/command-line-tutorial)
+    1. Mức độ quen thuộc của bạn đối với Git và [GitHub](https://github.com), vài lệnh Git mà bạn học được từ [Learn Enough Git to Be Dangerous](https://www.learnenough.com/git-tutorial)
+    2. Một số dòng lệnh Linux mà bạn tâm đắc nhất từ quyển [Learn Enough Command Line to Be Dangerous](https://www.learnenough.com/command-line-tutorial)
 
 ### Cách merge về master
 
