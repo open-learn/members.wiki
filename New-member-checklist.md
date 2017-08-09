@@ -1,4 +1,3 @@
-- [ ] Tạo [GitHub](https://github.com) account
 - [ ] Xem [video](https://youtu.be/5ue3qWR0mjA) hướng dẫn minh hoạ
 - [ ] Tạo [LinkedIn](https://www.linkedin.com) profile
 - [ ] Đọc [Hướng dẫn Git dành cho người mới bắt đầu](http://backlogtool.com/git-guide/vn/) và/hoặc [Learn Enough Git to Be Dangerous](https://www.learnenough.com/git-tutorial)
